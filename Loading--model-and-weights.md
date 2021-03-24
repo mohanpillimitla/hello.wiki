@@ -21,3 +21,11 @@ you can find the building and training of model in other page
   4.1` loaded_model.load_weights("./uploadimage/model.h5")`
 
 5.This means we can use the learning of our model for prediction
+
+
+### prediction
+
+After the file is uploaded it will call the predict method the predict method will intialize the model and load the weights as explained above
+
+2.` loaded_model = load_model_and_pretrained_weights()`-->initialize model and load weights`
+    `result = loaded_model.predict(test_image)` will return the class(floral,printed,stripes,plain)
