@@ -4,3 +4,6 @@
 2.you will see placeholder for uploading the file
 
 3.upload the file and the application will return the class of the image like printed,plain,geometric,floral
+
+<img src="images/Screenshot from 2021-03-24 13-14-00.png">
+
