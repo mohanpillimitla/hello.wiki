@@ -39,4 +39,6 @@ If we want to keep track of these files then we should add a model and also in v
 
 
 6.from this  method we will invoke our model and feed the image to the model
+
+7.Continued in [nextpage](https://github.com/mohanpillimitla/hello/wiki/Loading--model-and-weights)
        
