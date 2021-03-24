@@ -9,6 +9,6 @@
 
 4.This model predicts upto 17 classes .
 
-5.continued in[nextpage](https://github.com/mohanpillimitla/hello/wiki/Django-code-explanation-for-file-upload)
+5.continued in [nextpage](https://github.com/mohanpillimitla/hello/wiki/Django-code-explanation-for-file-upload)
 
 
