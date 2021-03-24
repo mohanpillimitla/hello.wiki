@@ -22,4 +22,6 @@ you can find the building and training of model in other page
 
 5.This means we can use the learning of our model for prediction
 
+6.continued in [nextpage](https://github.com/mohanpillimitla/hello/wiki/Integration-of-the-app-with-tensorflow-prediction-model)
+
 
