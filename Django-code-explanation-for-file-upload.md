@@ -22,5 +22,5 @@ file_uploaded is the field and FileField() is the field type.It will create a fo
         `file_uploaded = request.FILES.get('file_uploaded')`
         `if file_uploaded: `
             `return Response(predict(file_uploaded))`
-        `else:`
-            `raise NotImplementedError`
+6.from this  method we will invoke our model and feed the image to the model
+       
