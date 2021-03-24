@@ -7,13 +7,14 @@
         `class Meta:`
            `fields = ['file_uploaded']`
 
-file_uploaded is the field and FileField() is the field type.It will create a form with file upload field on the fly
+file_uploaded is the field and FileField() is the field type.It will create a form with file upload field on the fly.Here we are not using any models because we dont need to keep track of the file once it is predicted.
+If we want to keep track of these files then we should add a model and also in views we should use model viewset.
 
 
 
 
 
-2.In views.py we will use this serializer and specify this serializer class as belv
+2.In views.py we will use this serializer and specify this serializer class as below
      ` class UploadViewSet(ViewSet):`
           `serializer_class = UploadSerializer`
 
