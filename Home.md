@@ -1,2 +1,2 @@
 # **# Installation**
-You can download the source code of_ [my_project]_(https://github.com/mohanpillimitla/hello) here
+You can download the source code of my_project (https://github.com/mohanpillimitla/hello) here
