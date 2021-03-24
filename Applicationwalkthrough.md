@@ -7,3 +7,5 @@
 
 <img src="images/Screenshot from 2021-03-24 13-14-00.png">
 
+4.This model predicts upto 17 classes .
+
