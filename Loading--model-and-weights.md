@@ -20,4 +20,4 @@ you can find the building and training of model in other page
 4.how to load weights from disk to our model??
   4.1` loaded_model.load_weights("./uploadimage/model.h5")`
 
-5.This means we use the learning of our model for prediction
+5.This means we can use the learning of our model for prediction
