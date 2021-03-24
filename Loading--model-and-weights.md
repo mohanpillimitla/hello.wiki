@@ -4,7 +4,7 @@ model.h5
 
 **model.json is the json format of our model and model.h5 are the weights we got after training our model**
 
-you can find the building and training of model in other page
+you can find the building and training of model in https://github.com/mohanpillimitla/hello/blob/master/uploadimage/model.ipynb
 
 
 1.we have model.json file which will have the model stored in json format.
