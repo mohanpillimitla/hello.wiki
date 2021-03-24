@@ -22,6 +22,8 @@
 
 3.python manage.py runserver will start the server at http://localhost:8000
 
+4.Continued in [nextpage](https://github.com/mohanpillimitla/hello/wiki/Applicationwalkthrough)
+
 
 
 
