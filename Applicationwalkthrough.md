@@ -1,1 +1,6 @@
-# USAGE
+###  USAGE
+1.navigate to http://localhost:8000/upload
+
+2.you will see placeholder for uploading the file
+
+3.upload the file and the application will return the class of the image like printed,plain,geometric
