@@ -2,11 +2,13 @@
 ### This is after only once you have build the model and train it.since i have already trained the model so i got these files model.json and 
 model.h5
 
+**The accuracy of my model is 73.7% with train data and 72% with validation data**
+
 **model.json is the json format of our model and model.h5 are the weights we got after training our model**
 
 you can find the building and training of model in https://github.com/mohanpillimitla/hello/blob/master/uploadimage/model.ipynb
 
-yo can train the model the by opening the model.ipynb in google collab by clicking the link open in collab present above the notebook in github
+you can train the model the by opening the model.ipynb in google collab by clicking the link open in collab present above the notebook in github
 
 
 1.we have model.json file which will have the model stored in json format.
