@@ -6,6 +6,8 @@ model.h5
 
 you can find the building and training of model in https://github.com/mohanpillimitla/hello/blob/master/uploadimage/model.ipynb
 
+yo can train the model the by opening the model.ipynb in google collab by clicking the link open in collab present above the notebook in github
+
 
 1.we have model.json file which will have the model stored in json format.
 
